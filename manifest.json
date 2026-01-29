@@ -1,0 +1,14 @@
+{
+    "name": "Princesses VS Epidemic",
+	"short_name": "Princesses VS Epidemic",
+	"description": "In this difficult time, the princesses forgot about their privileges. Each of them tries to be useful. Eliza goes to the supermarket to buy groceries for an elderly couple living in the neighborhood. Do not forget to put on a princess mask and protective glasses on a princess volunteer. Tiara works in a hospital and takes care of patients. Her work is hard and noble. Milana is working on a vaccine in the lab. Princesses wish you good health. Take care of yourself during an epidemic!",
+    "icons": [{
+        "src": "library/icons/icon_128_128.png",
+        "sizes": "128x128",
+		"type": "image/png"
+    }],
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#000000",
+	"theme_color": "#000000"
+}
